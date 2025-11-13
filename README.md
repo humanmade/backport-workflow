@@ -32,7 +32,7 @@ permissions:
 jobs:
   backport:
     if: github.event.pull_request.merged == true
-    uses: humanmade/backport-workflow/backport-module.yml@main
+    uses: humanmade/backport-workflow/.github/workflows/backport-module.yml@main
 ```
 
 That's it! The workflow is now active.
@@ -83,7 +83,7 @@ If you prefer different label naming:
 jobs:
   backport:
     if: github.event.pull_request.merged == true
-    uses: humanmade/backport-workflow/backport-module.yml@main
+    uses: humanmade/backport-workflow/.github/workflows/backport-module.yml@main
     with:
       label_pattern: '^cherry-pick-to ([^ ]+)$'
 ```
