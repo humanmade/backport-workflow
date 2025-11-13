@@ -31,7 +31,7 @@ permissions:
 jobs:
   backport:
     if: github.event.pull_request.merged == true
-    uses: humanmade/backport-workflow/backport-module.yml@main
+    uses: humanmade/backport-workflow/.github/workflows/backport-module.yml@main
 ```
 
 ### Customizing the Label Pattern
@@ -42,7 +42,7 @@ If you want to use a different label pattern:
 jobs:
   backport:
     if: github.event.pull_request.merged == true
-    uses: humanmade/backport-workflow/backport-module.yml@main
+    uses: humanmade/backport-workflow/.github/workflows/backport-module.yml@main
     with:
       label_pattern: '^cherry-pick-to ([^ ]+)$'
 ```
