@@ -112,9 +112,9 @@ See [.github/workflows/README.md](.github/workflows/README.md) for detailed docu
 
 This workflow uses the following external GitHub Actions:
 
-- **[actions/checkout@v4](https://github.com/actions/checkout)** - Checks out the repository code
-- **[korthout/backport-action@v3](https://github.com/korthout/backport-action)** - Core backport functionality for cherry-picking commits
-- **[actions/github-script@v7](https://github.com/actions/github-script)** - Enables custom JavaScript to interact with GitHub API for posting conflict resolution instructions
+- **[actions/checkout@v7](https://github.com/actions/checkout)** - Checks out the repository code
+- **[korthout/backport-action@v5](https://github.com/korthout/backport-action)** - Core backport functionality for cherry-picking commits
+- **[actions/github-script@v9](https://github.com/actions/github-script)** - Enables custom JavaScript to interact with GitHub API for posting conflict resolution instructions
 
 ## License
 
